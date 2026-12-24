@@ -2,7 +2,7 @@
 
 [简体中文](#简体中文) · [English](#english) · [SKILL.md](skills/swarmit/SKILL.md)
 
-**xqc** · Codex Skill
+**hap1bech** · Codex Skill · [MIT License](LICENSE)
 
 让多个智能体分头查资料、交叉核对，再把结果交给负责创作的智能体。
 
